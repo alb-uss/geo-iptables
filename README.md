@@ -11,7 +11,8 @@ sudo apt install curl iptables ipset
 ## Usage
 
 ```bash
-./asn-whitelist.sh AS3215 203.0.113.5   # ASN et/ou votre IP
+./asn-whitelist.sh AS3215 12322
+echo "203.0.113.5" >> whitelist.txt   # votre IP, si hors de ces ASN
 sudo ./geoblock.sh -w whitelist.txt -a cn ru
 ```
 
