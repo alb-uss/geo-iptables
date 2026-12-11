@@ -18,6 +18,8 @@ sudo ./geoblock.sh -w whitelist.txt -a cn ru
 
 `asn-whitelist.sh` écrase `whitelist.txt` (autre fichier : `-o`).
 
+Codes pays : [ISO 3166-1 alpha-2](https://fr.wikipedia.org/wiki/ISO_3166-1) (`fr`, `cn`, `ru`…).
+
 | Option | Rôle |
 |---|---|
 | `-w fichier` | IP/CIDR à ne jamais bloquer |
