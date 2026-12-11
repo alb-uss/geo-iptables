@@ -11,9 +11,11 @@ sudo apt install curl iptables ipset
 ## Usage
 
 ```bash
-echo "203.0.113.5" > whitelist.txt   # remplacer par votre IP
+./asn-whitelist.sh AS3215 203.0.113.5   # ASN et/ou votre IP
 sudo ./geoblock.sh -w whitelist.txt -a cn ru
 ```
+
+`asn-whitelist.sh` écrase `whitelist.txt` (autre fichier : `-o`).
 
 | Option | Rôle |
 |---|---|
@@ -31,4 +33,4 @@ Retirer le blocage : `sudo ./geoblock-out/apply.sh remove`
 - Les règles sont perdues au redémarrage : relancer après Docker et le pare-feu.
 - Garder un accès console de secours.
 
-Source des plages : [ipverse/country-ip-blocks](https://github.com/ipverse/country-ip-blocks)
+Source des plages : [ipverse/country-ip-blocks](https://github.com/ipverse/country-ip-blocks) et [ipverse/as-ip-blocks](https://github.com/ipverse/as-ip-blocks)
